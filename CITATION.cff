@@ -3,6 +3,7 @@ message: "If you use this software or its reproducibility materials, please cite
 title: "Scale-Dependent Numerical Artifacts in Gaussian Causal Emergence: Riemannian Optimization Can Mimic Dynamical Transitions: reproducibility package"
 type: software
 version: "1.1.0"
+doi: "10.5281/zenodo.25701575"
 authors:
   - family-names: Mora
     given-names: Felipe
