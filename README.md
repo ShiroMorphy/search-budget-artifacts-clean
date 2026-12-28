@@ -98,6 +98,9 @@ The top-level directories preserve the original reproducibility workflow. The R1
 
 ## Data availability and provenance
 
+The R1 reproducibility archive is identified by
+[DOI: 10.5281/zenodo.25701575](https://doi.org/10.5281/zenodo.25701575).
+
 The original replication package is permanently archived at:
 
 [Zenodo — DOI 10.5281/zenodo.22825121](https://doi.org/10.5281/zenodo.22825121)
