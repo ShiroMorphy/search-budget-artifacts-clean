@@ -1,24 +1,43 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "Search-Budget Artifacts in Gaussian Continuous Causal Emergence: clean reproducibility package"
-version: "1.0.0"
-date-released: 2026-09-16
+message: "If you use this software or its reproducibility materials, please cite the specific version used."
+title: "Scale-Dependent Numerical Artifacts in Gaussian Causal Emergence: Riemannian Optimization Can Mimic Dynamical Transitions: reproducibility package"
+type: software
+version: "1.1.0"
 authors:
   - family-names: Mora
     given-names: Felipe
     orcid: "https://orcid.org/0009-0001-1034-5948"
-    affiliation: "Universidad Técnica Federico Santa María"
-    email: felipe.morar@usm.cl
-license: MIT
+    affiliation: "Universidad Viña del Mar, Chile"
+    email: "felipe.mora@uvm.cl"
 repository-code: "https://github.com/ShiroMorphy/search-budget-artifacts-clean"
+url: "https://github.com/ShiroMorphy/search-budget-artifacts-clean"
+license: MIT
 abstract: >-
-  Production estimator, CPU-only reproduction runners, data-retrieval scripts,
-  figures, archived numerical outputs and Lean 4 formalization for the paper
-  "Search-Budget Artifacts in Gaussian Continuous Causal Emergence: Fixed-Step
-  Riemannian Optimization Can Manufacture Apparent Scale Dependence".
+  Reproducibility software and numerical evidence accompanying Revision 1
+  of the study of scale-dependent numerical artifacts in Gaussian causal
+  emergence. The package includes analytical benchmark experiments,
+  adaptive Riemannian optimizer comparisons, directed-network bounds,
+  portfolio dimension-exclusion tests, calendar-aware climate analyses,
+  fitted systems, feasible projection witnesses, and verification scripts.
+  Code and formalization are MIT-licensed; figures and archived numerical
+  outputs remain copyright Felipe Mora, and third-party data retain their
+  original terms.
 keywords:
   - causal emergence
   - effective information
   - Riemannian optimization
   - Stiefel manifold
+  - numerical artifacts
+  - dynamical transitions
   - reproducibility
+  - nonlinear dynamical systems
+references:
+  - type: software
+    title: "Scale-Dependent Numerical Artifacts in Gaussian Causal Emergence: Riemannian Optimization Can Mimic Dynamical Transitions: replication package"
+    authors:
+      - family-names: Mora
+        given-names: Felipe
+        orcid: "https://orcid.org/0009-0001-1034-5948"
+    version: "1.0.0"
+    date-released: "2026-09-18"
+    doi: "10.5281/zenodo.22825121"
