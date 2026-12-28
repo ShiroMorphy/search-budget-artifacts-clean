@@ -1,25 +1,39 @@
 {
-  "title": "Search-Budget Artifacts in Gaussian Continuous Causal Emergence: replication package",
-  "version": "1.0.0",
-  "description": "<p>Clean reproducibility package for the paper <em>Search-Budget Artifacts in Gaussian Continuous Causal Emergence: Fixed-Step Riemannian Optimization Can Manufacture Apparent Scale Dependence</em>. Contains the production estimator and CPU-only reproduction runners, the data-retrieval script for the industry portfolio returns, the four figures, archived numerical outputs, and a Lean 4 formalization of the exact closure decomposition plus a related Rayleigh-Ritz compression inequality.</p><p>This clean v1.0.0 publication aligns the reproducibility package with the final submission. The numerical code, data-retrieval workflow, figures, and archived outputs are unchanged from the prior snapshots. The industry portfolio returns are not redistributed; they are retrieved from the Kenneth R. French Data Library and verified by SHA-256 against the file used in the paper. Manuscript and journal submission materials are intentionally excluded.</p>",
+  "title": "Scale-Dependent Numerical Artifacts in Gaussian Causal Emergence: Riemannian Optimization Can Mimic Dynamical Transitions: reproducibility package",
+  "version": "1.1.0",
+  "description": "<p>Reproducibility software and numerical evidence accompanying Revision 1 of the study of scale-dependent numerical artifacts in Gaussian causal emergence. The archive preserves the original reproducibility materials and extends them with updated benchmark experiments, adaptive Riemannian optimizer comparisons, directed-network bounds, portfolio dimension-exclusion tests, calendar-aware climate analyses, fitted systems, feasible projection witnesses, and verification scripts.</p><p>The R1 supplement contains 127 files, including 17 additional numerical control tables, 36 stored feasible projection matrices, four revised figures, and a SHA-256 integrity manifest. The documented computational workflow can be executed offline after installing the required dependencies. Raw daily industry portfolio returns from the Kenneth R. French Data Library are excluded from redistribution.</p><p>Code and Lean 4 formalization are released under the MIT License. Figures and archived numerical outputs remain copyright Felipe Mora. Third-party data retain their original terms. Manuscript submission materials and editorial correspondence are excluded.</p>",
   "creators": [
     {
       "name": "Mora, Felipe",
-      "affiliation": "Universidad Técnica Federico Santa María, Valparaíso, Chile",
+      "affiliation": "Universidad Viña del Mar, Chile",
       "orcid": "0009-0001-1034-5948"
     }
   ],
-  "license": "other",
-  "rights": "Code and Lean formalization: MIT License. Figures and archived numerical outputs: copyright Felipe Mora; not licensed under MIT. Industry portfolio returns are not distributed.",
   "upload_type": "software",
   "access_right": "open",
+  "license": "other",
   "language": "eng",
   "keywords": [
     "causal emergence",
     "effective information",
     "Riemannian optimization",
     "Stiefel manifold",
+    "numerical artifacts",
+    "dynamical transitions",
     "reproducibility",
+    "nonlinear dynamical systems",
     "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22825121",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/ShiroMorphy/search-budget-artifacts-clean/tree/0b08e49825c4dc41b54271e98c6bdc2e2772725a",
+      "relation": "references",
+      "resource_type": "software"
+    }
   ]
 }
